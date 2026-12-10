@@ -10,3 +10,11 @@ build/
 # Temporales del sistema
 Thumbs.db
 .DS_Store
+
+
+# Credenciales locales del ESP32 (no subir a Git)
+Firmware_ESP32/AndokeNodo/config.h
+
+# Archivos generados por el laboratorio HTTP
+Simulaciones/Lab_Sync_HTTP/servidor_audios/
+Simulaciones/Lab_Sync_HTTP/sd_virtual/
