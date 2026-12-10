@@ -1,5 +1,6 @@
 import hashlib
 import json
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -9,7 +10,7 @@ from pathlib import Path
 # Rutas temporales de laboratorio, NO contrato TEL-04
 # ==========================================
 
-HOST = "127.0.0.1"
+HOST = sys.argv[1] if len(sys.argv) > 1 else "127.0.0.1"
 PUERTO = 8080
 
 BASE_DIR = Path(__file__).resolve().parent
